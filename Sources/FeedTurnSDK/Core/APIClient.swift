@@ -1,9 +1,9 @@
 import Foundation
 
 struct APIClient {
-    private let config: FeedSenseConfig
+    private let config: FeedTurnConfig
 
-    init(config: FeedSenseConfig) {
+    init(config: FeedTurnConfig) {
         self.config = config
     }
 

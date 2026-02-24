@@ -1,6 +1,6 @@
 import Foundation
 
-public struct FeedSenseConfig {
+public struct FeedTurnConfig {
     public let apiKey: String
     public var apiUrl: String
     public var primaryColor: String
@@ -8,7 +8,7 @@ public struct FeedSenseConfig {
 
     public init(
         apiKey: String,
-        apiUrl: String = "https://api.feedsense.io",
+        apiUrl: String = "https://api.feedturn.com",
         primaryColor: String = "#6366f1",
         locale: String = "en"
     ) {

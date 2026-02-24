@@ -4,12 +4,12 @@ import UIKit
 public class FeedSense {
     private static var shared: FeedSense?
 
-    private let config: FeedSenseConfig
+    private let config: FeedTurnConfig
     private let apiClient: APIClient
     private var shakeDetector: ShakeDetector?
     private var isShakeEnabled = false
 
-    private init(config: FeedSenseConfig) {
+    private init(config: FeedTurnConfig) {
         self.config = config
         self.apiClient = APIClient(config: config)
     }
@@ -17,8 +17,8 @@ public class FeedSense {
     // MARK: - Public API
 
     /// Initialize the SDK. Call once in AppDelegate or @main.
-    public static func initialize(apiKey: String, configure: ((inout FeedSenseConfig) -> Void)? = nil) {
-        var config = FeedSenseConfig(apiKey: apiKey)
+    public static func initialize(apiKey: String, configure: ((inout FeedTurnConfig) -> Void)? = nil) {
+        var config = FeedTurnConfig(apiKey: apiKey)
         configure?(&config)
         shared = FeedSense(config: config)
     }

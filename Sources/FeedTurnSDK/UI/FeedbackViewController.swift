@@ -1,7 +1,7 @@
 import UIKit
 
 class FeedbackViewController: UIViewController {
-    private let config: FeedSenseConfig
+    private let config: FeedTurnConfig
     private let screenshotData: Data?
     private let onSubmit: ([String: Any]) -> Void
 
@@ -10,7 +10,7 @@ class FeedbackViewController: UIViewController {
     private let submitButton = UIButton(type: .system)
 
     init(
-        config: FeedSenseConfig,
+        config: FeedTurnConfig,
         screenshotData: Data?,
         onSubmit: @escaping ([String: Any]) -> Void
     ) {

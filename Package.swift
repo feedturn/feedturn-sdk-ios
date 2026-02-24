@@ -2,22 +2,22 @@
 import PackageDescription
 
 let package = Package(
-    name: "FeedSenseSDK",
+    name: "FeedTurnSDK",
     platforms: [
         .iOS(.v14),
     ],
     products: [
-        .library(name: "FeedSenseSDK", targets: ["FeedSenseSDK"]),
+        .library(name: "FeedTurnSDK", targets: ["FeedTurnSDK"]),
     ],
     targets: [
         .target(
-            name: "FeedSenseSDK",
-            path: "Sources/FeedSenseSDK"
+            name: "FeedTurnSDK",
+            path: "Sources/FeedTurnSDK"
         ),
         .testTarget(
-            name: "FeedSenseSDKTests",
-            dependencies: ["FeedSenseSDK"],
-            path: "Tests/FeedSenseSDKTests"
+            name: "FeedTurnSDKTests",
+            dependencies: ["FeedTurnSDK"],
+            path: "Tests/FeedTurnSDKTests"
         ),
     ]
 )
